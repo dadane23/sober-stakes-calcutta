@@ -72,5 +72,23 @@ const LEADERBOARD_SNAPSHOTS=[
       {owner:"Dave G",rank:11,invested:2262.50,modeledPayoutEV:395.26,evVsCost:-1867.24,anyCfpPayoutProbability:51.11},
       {owner:"Jordan",rank:12,invested:300.00,modeledPayoutEV:2.08,evVsCost:-297.92,anyCfpPayoutProbability:0.20}
     ]
+  },
+  {
+    week:"2026-11-09",
+    dataThrough:"2026-11-07",
+    participants:[
+      {owner:"John",rank:1,invested:4320.83,modeledPayoutEV:5736.66,evVsCost:1415.82,anyCfpPayoutProbability:100.00},
+      {owner:"Freddie",rank:2,invested:4525.00,modeledPayoutEV:4817.07,evVsCost:292.07,anyCfpPayoutProbability:99.51},
+      {owner:"Dagem",rank:3,invested:4400.00,modeledPayoutEV:4475.28,evVsCost:75.28,anyCfpPayoutProbability:99.96},
+      {owner:"Bob",rank:4,invested:3245.83,modeledPayoutEV:4189.18,evVsCost:943.35,anyCfpPayoutProbability:100.00},
+      {owner:"Robert A",rank:5,invested:4750.00,modeledPayoutEV:3962.96,evVsCost:-787.04,anyCfpPayoutProbability:93.49},
+      {owner:"Ralph",rank:6,invested:1300.00,modeledPayoutEV:2721.56,evVsCost:1421.56,anyCfpPayoutProbability:92.50},
+      {owner:"Jake",rank:7,invested:3770.83,modeledPayoutEV:2509.15,evVsCost:-1261.68,anyCfpPayoutProbability:99.55},
+      {owner:"Josh B",rank:8,invested:2495.00,modeledPayoutEV:1094.67,evVsCost:-1400.33,anyCfpPayoutProbability:52.81},
+      {owner:"Adam",rank:9,invested:4125.00,modeledPayoutEV:822.27,evVsCost:-3302.73,anyCfpPayoutProbability:42.08},
+      {owner:"Dave G",rank:10,invested:2262.50,modeledPayoutEV:553.05,evVsCost:-1709.45,anyCfpPayoutProbability:52.56},
+      {owner:"Brent S",rank:11,invested:1025.00,modeledPayoutEV:269.21,evVsCost:-755.79,anyCfpPayoutProbability:41.70},
+      {owner:"Jordan",rank:12,invested:300.00,modeledPayoutEV:0.00,evVsCost:-300.00,anyCfpPayoutProbability:0.00}
+    ]
   }
 ];
